@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spirit of Plants — Профиль</title>
+<link rel="stylesheet" href="shared.css">
+<link rel="stylesheet" href="profile.css">
+</head>
+<body>
+
+<div class="page-header">
+  <div class="breadcrumb">
+    <a href="index.html">← Spirit of Plants</a>
+    <span>/</span>
+    <b>Профиль</b>
+  </div>
+  <div class="theme-toggle" onclick="toggleTheme()">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <circle cx="12" cy="12" r="4"/>
+      <line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+      <line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/>
+    </svg>
+    <span id="theme-label">Тёмная тема</span>
+  </div>
+</div>
+
+<div class="section-label">Профиль пользователя · 5 экранов</div>
+<div class="screens-grid">
+
+<!-- ==================== 1. ГЛАВНЫЙ ЭКРАН ПРОФИЛЯ ==================== -->
+<div class="screen-wrap">
+  <div class="screen-label">Профиль</div>
+  <div class="phone">
+    <div class="status-bar"><span class="status-time">9:41</span><div class="status-icons"><svg viewBox="0 0 24 24"><path d="M1 6l5 4 4-3 4 3 5-4" stroke="currentColor" stroke-width="2" fill="none"/></svg><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M22 11v2" stroke="currentColor" stroke-width="2"/></svg></div></div>
+    <div class="nav-bar">
+      <span class="nav-title">Профиль</span><div class="nav-spacer"></div>
+      <div class="nav-btn"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></div>
+    </div>
+    <div class="scroll-area">
+      <!-- Шапка профиля без stats -->
+      <div class="profile-hero">
+        <div class="profile-avatar">А</div>
+        <div class="profile-name">Анна Смирнова</div>
+        <div class="profile-email">anna@example.com</div>
+      </div>
+
+      <div class="menu-section">
+        <div class="menu-section-title">Аккаунт</div>
+        <div class="menu-item">
+          <div class="menu-icon"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+          <div class="menu-text"><div class="menu-title">Личные данные</div></div>
+          <div class="menu-chevron"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-icon"><svg viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></div>
+          <div class="menu-text"><div class="menu-title">Уведомления</div></div>
+          <div class="menu-chevron"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-icon"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+          <div class="menu-text"><div class="menu-title">Безопасность</div></div>
+          <div class="menu-chevron"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></div>
+          <div class="menu-text"><div class="menu-title">Настройки</div></div>
+          <div class="menu-chevron"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-icon"><svg viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg></div>
+          <div class="menu-text"><div class="menu-title menu-title--danger">Выйти</div></div>
+        </div>
+      </div>
+      <div style="height:20px;"></div>
+    </div>
+    <div class="tab-bar">
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div><div class="tab-label">Лента</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/></svg></div><div class="tab-label">Магазин</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div class="tab-label">Чат</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg><span class="tab-dot"></span></div><div class="tab-label">Заказы</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><div class="tab-label">Отзывы</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== 2. ЛИЧНЫЕ ДАННЫЕ ==================== -->
+<div class="screen-wrap">
+  <div class="screen-label">Личные данные</div>
+  <div class="phone">
+    <div class="status-bar"><span class="status-time">9:41</span><div class="status-icons"><svg viewBox="0 0 24 24"><path d="M1 6l5 4 4-3 4 3 5-4" stroke="currentColor" stroke-width="2" fill="none"/></svg><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M22 11v2" stroke="currentColor" stroke-width="2"/></svg></div></div>
+    <div class="nav-bar">
+      <div class="nav-back"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+      <span class="nav-title">Личные данные</span>
+    </div>
+    <div class="scroll-area">
+      <div class="pd-personal-hero">
+        <div class="personal-avatar">А</div>
+        <div class="personal-avatar-hint">Изменить фото</div>
+      </div>
+      <div class="field-section">
+        <div class="field-group">
+          <div class="field-label">Имя</div>
+          <div class="field-value">Анна Смирнова</div>
+        </div>
+        <div class="field-group">
+          <div class="field-label">Email</div>
+          <div class="field-value">anna@example.com</div>
+        </div>
+        <div class="field-group">
+          <div class="field-label">Телефон</div>
+          <div class="field-value field-value--placeholder">Не указан</div>
+        </div>
+        <div class="field-group">
+          <div class="field-label">Город</div>
+          <div class="field-value field-value--placeholder">Не указан</div>
+        </div>
+      </div>
+      <div style="padding:0 16px;">
+        <div class="personal-save-btn">Сохранить изменения</div>
+      </div>
+    </div>
+    <div class="tab-bar">
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div><div class="tab-label">Лента</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2"/></svg></div><div class="tab-label">Магазин</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div class="tab-label">Чат</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg><span class="tab-dot"></span></div><div class="tab-label">Заказы</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><div class="tab-label">Отзывы</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== 4. УВЕДОМЛЕНИЯ ==================== -->
+<div class="screen-wrap">
+  <div class="screen-label">Уведомления</div>
+  <div class="phone">
+    <div class="status-bar"><span class="status-time">9:41</span><div class="status-icons"><svg viewBox="0 0 24 24"><path d="M1 6l5 4 4-3 4 3 5-4" stroke="currentColor" stroke-width="2" fill="none"/></svg><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M22 11v2" stroke="currentColor" stroke-width="2"/></svg></div></div>
+    <div class="nav-bar">
+      <div class="nav-back"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+      <span class="nav-title">Уведомления</span>
+    </div>
+    <div class="scroll-area">
+      <div class="notif-section">
+        <div class="notif-section-title">Магазин</div>
+        <div class="notif-item">
+          <div class="notif-text">
+            <div class="notif-title">Новые товары</div>
+            <div class="notif-sub">Когда появляются новые растения</div>
+          </div>
+          <div class="toggle-switch toggle-switch--on"><div class="toggle-thumb"></div></div>
+        </div>
+        <div class="notif-item">
+          <div class="notif-text">
+            <div class="notif-title">Статус заказа</div>
+            <div class="notif-sub">Изменения по вашим заказам</div>
+          </div>
+          <div class="toggle-switch toggle-switch--on"><div class="toggle-thumb"></div></div>
+        </div>
+        <div class="notif-item">
+          <div class="notif-text">
+            <div class="notif-title">Акции и предложения</div>
+            <div class="notif-sub">Скидки и спецпредложения</div>
+          </div>
+          <div class="toggle-switch"><div class="toggle-thumb"></div></div>
+        </div>
+      </div>
+      <div class="notif-section">
+        <div class="notif-section-title">Сообщество</div>
+        <div class="notif-item">
+          <div class="notif-text">
+            <div class="notif-title">Новые посты в ленте</div>
+            <div class="notif-sub">Публикации Spirit of Plants</div>
+          </div>
+          <div class="toggle-switch toggle-switch--on"><div class="toggle-thumb"></div></div>
+        </div>
+        <div class="notif-item">
+          <div class="notif-text">
+            <div class="notif-title">Ответы на комментарии</div>
+            <div class="notif-sub">Когда отвечают на ваши комментарии</div>
+          </div>
+          <div class="toggle-switch toggle-switch--on"><div class="toggle-thumb"></div></div>
+        </div>
+        <div class="notif-item">
+          <div class="notif-text">
+            <div class="notif-title">Новые сообщения в чате</div>
+            <div class="notif-sub">Ответы продавца в вашем чате</div>
+          </div>
+          <div class="toggle-switch toggle-switch--on"><div class="toggle-thumb"></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="tab-bar">
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div><div class="tab-label">Лента</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2"/></svg></div><div class="tab-label">Магазин</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div class="tab-label">Чат</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg><span class="tab-dot"></span></div><div class="tab-label">Заказы</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><div class="tab-label">Отзывы</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== 5. БЕЗОПАСНОСТЬ ==================== -->
+<div class="screen-wrap">
+  <div class="screen-label">Безопасность</div>
+  <div class="phone">
+    <div class="status-bar"><span class="status-time">9:41</span><div class="status-icons"><svg viewBox="0 0 24 24"><path d="M1 6l5 4 4-3 4 3 5-4" stroke="currentColor" stroke-width="2" fill="none"/></svg><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M22 11v2" stroke="currentColor" stroke-width="2"/></svg></div></div>
+    <div class="nav-bar">
+      <div class="nav-back"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+      <span class="nav-title">Безопасность</span>
+    </div>
+    <div class="scroll-area">
+      <div class="menu-section">
+        <div class="menu-section-title">PIN-код</div>
+        <div class="menu-item">
+          <div class="menu-icon green"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+          <div class="menu-text"><div class="menu-title">Сменить PIN-код</div><div class="menu-subtitle">Текущий код установлен</div></div>
+          <div class="menu-chevron"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+        </div>
+      </div>
+      <div class="menu-section">
+        <div class="menu-section-title">Дополнительно</div>
+        <div class="notif-item" style="background:var(--surface);border-bottom:1px solid var(--border);padding:14px 16px;">
+          <div class="notif-text">
+            <div class="notif-title" style="font-size:14px;font-weight:500;color:var(--text-1);">Биометрия</div>
+            <div class="notif-sub">Face ID / Touch ID</div>
+          </div>
+          <div class="toggle-switch toggle-switch--on"><div class="toggle-thumb"></div></div>
+        </div>
+      </div>
+      <div class="menu-section">
+        <div class="menu-section-title">Активные сессии</div>
+        <div class="session-item">
+          <div class="session-icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></div>
+          <div class="session-info">
+            <div class="session-name">iPhone 14 Pro · сейчас</div>
+            <div class="session-meta">Москва · текущая сессия</div>
+          </div>
+          <div class="session-current">Активна</div>
+        </div>
+        <div class="session-item">
+          <div class="session-icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></div>
+          <div class="session-info">
+            <div class="session-name">iPhone 12 · 2 дня назад</div>
+            <div class="session-meta">Москва · последний вход 5 апр</div>
+          </div>
+          <div class="session-close"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></div>
+        </div>
+      </div>
+    </div>
+    <div class="tab-bar">
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div><div class="tab-label">Лента</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2"/></svg></div><div class="tab-label">Магазин</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div class="tab-label">Чат</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg><span class="tab-dot"></span></div><div class="tab-label">Заказы</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><div class="tab-label">Отзывы</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== 5. НАСТРОЙКИ ==================== -->
+<div class="screen-wrap">
+  <div class="screen-label">Настройки</div>
+  <div class="phone">
+    <div class="status-bar"><span class="status-time">9:41</span><div class="status-icons"><svg viewBox="0 0 24 24"><path d="M1 6l5 4 4-3 4 3 5-4" stroke="currentColor" stroke-width="2" fill="none"/></svg><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M22 11v2" stroke="currentColor" stroke-width="2"/></svg></div></div>
+    <div class="nav-bar">
+      <div class="nav-back"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+      <span class="nav-title">Настройки</span>
+    </div>
+    <div class="scroll-area">
+
+      <!-- Тема -->
+      <div class="menu-section">
+        <div class="menu-section-title">Оформление</div>
+        <div style="background:var(--surface);border-bottom:1px solid var(--border);padding:14px 16px;">
+          <div style="font-size:14px;font-weight:500;color:var(--text-1);margin-bottom:10px;">Тема оформления</div>
+          <div style="display:flex;border-radius:10px;overflow:hidden;border:1px solid var(--border);gap:0;">
+            <div style="flex:1;padding:8px 0;text-align:center;font-size:13px;font-weight:600;background:var(--primary);color:#fff;">Светлая</div>
+            <div style="flex:1;padding:8px 0;text-align:center;font-size:13px;font-weight:500;color:var(--text-2);background:var(--surface);border-left:1px solid var(--border);">Тёмная</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- О приложении -->
+      <div class="menu-section">
+        <div class="menu-section-title">О приложении</div>
+        <div class="menu-item" style="pointer-events:none;">
+          <div class="menu-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></div>
+          <div class="menu-text">
+            <div class="menu-title">Версия приложения</div>
+            <div class="menu-subtitle">1.0.0 (сборка 1)</div>
+          </div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div>
+          <div class="menu-text"><div class="menu-title">Политика конфиденциальности</div></div>
+          <div class="menu-chevron"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div>
+          <div class="menu-text"><div class="menu-title">Пользовательское соглашение</div></div>
+          <div class="menu-chevron"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+        </div>
+      </div>
+
+      <div style="height:20px;"></div>
+    </div>
+    <div class="tab-bar">
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div><div class="tab-label">Лента</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/></svg></div><div class="tab-label">Магазин</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div class="tab-label">Чат</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div><div class="tab-label">Заказы</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><div class="tab-label">Отзывы</div></div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<script>
+  let dark = false;
+  function toggleTheme() {
+    dark = !dark;
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : '');
+    document.getElementById('theme-label').textContent = dark ? 'Светлая тема' : 'Тёмная тема';
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spirit of Plants — Авторизация</title>
+<link rel="stylesheet" href="shared.css">
+<link rel="stylesheet" href="auth.css">
+</head>
+<body>
+
+<div class="page-header">
+  <div class="breadcrumb">
+    <a href="index.html">← Spirit of Plants</a>
+    <span>/</span>
+    <b>Авторизация</b>
+  </div>
+  <div class="theme-toggle" onclick="toggleTheme()">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <circle cx="12" cy="12" r="4"/>
+      <line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+      <line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/>
+    </svg>
+    <span id="theme-label">Тёмная тема</span>
+  </div>
+</div>
+
+<!-- Flow diagram -->
+<div class="flow-diagram">
+  <div class="flow-title">Флоу регистрации / входа</div>
+  <div class="flow-steps">
+    <div class="flow-step"><div class="flow-box">Ввод email</div><div class="flow-arrow">→</div></div>
+    <div class="flow-step"><div class="flow-box flow-box--new">Имя и город</div><div class="flow-arrow">→</div></div>
+    <div class="flow-step"><div class="flow-box">OTP-код на email</div><div class="flow-arrow">→</div></div>
+    <div class="flow-step"><div class="flow-box">Создать PIN</div><div class="flow-arrow">→</div></div>
+    <div class="flow-step"><div class="flow-box">Подтвердить PIN</div><div class="flow-arrow">→</div></div>
+    <div class="flow-step"><div class="flow-box">✓ Вход выполнен</div></div>
+  </div>
+  <div class="flow-note">Только при регистрации нового аккаунта: после email запрашиваются имя и город, затем отправляется OTP-код. Повторный вход (токен &lt; 7 дней): экран PIN. Токен &gt; 7 дней: флоу с email заново.</div>
+</div>
+
+<div class="section-label">Регистрация и авторизация · 6 экранов</div>
+<div class="screens-grid">
+
+  <!-- 1: Email -->
+  <div class="screen-wrap">
+    <div class="screen-label">1 · Ввод email</div>
+    <div class="phone">
+      <div class="status-bar"><span class="status-time">9:41</span><div class="status-icons"><svg viewBox="0 0 24 24"><path d="M1 6l5 4 4-3 4 3 5-4" stroke="currentColor" stroke-width="2" fill="none"/></svg><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M22 11v2" stroke="currentColor" stroke-width="2"/></svg></div></div>
+      <div class="auth-body" style="justify-content:flex-start;padding-top:60px;">
+        <div class="auth-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+        <div class="auth-title">Добро пожаловать</div>
+        <div class="auth-subtitle">Введите email, чтобы войти или создать аккаунт</div>
+        <div class="auth-input-wrap">
+          <div class="auth-input-label">Email</div>
+          <div class="auth-input focused">anna@example.com</div>
+        </div>
+        <div class="auth-btn">Продолжить</div>
+        <div class="auth-hint">Укажите почту для входа или создания аккаунта</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2: Profile data -->
+  <div class="screen-wrap">
+    <div class="screen-label">2 · Данные профиля</div>
+    <div class="phone">
+      <div class="status-bar"><span class="status-time">9:41</span><div class="status-icons"><svg viewBox="0 0 24 24"><path d="M1 6l5 4 4-3 4 3 5-4" stroke="currentColor" stroke-width="2" fill="none"/></svg><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M22 11v2" stroke="currentColor" stroke-width="2"/></svg></div></div>
+      <div class="nav-bar"><div class="nav-back"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div></div>
+      <div class="auth-body" style="justify-content:flex-start;padding-top:40px;">
+        <div class="auth-icon"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <div class="auth-title">Расскажите о себе</div>
+        <div class="auth-subtitle">Эти данные нужны для оформления заказов</div>
+        <div class="auth-input-wrap">
+          <div class="auth-input-label">Имя <span style="color:var(--heart);">*</span></div>
+          <div class="auth-input focused">Анна Смирнова</div>
+        </div>
+        <div class="auth-input-wrap">
+          <div class="auth-input-label">Город <span style="color:var(--heart);">*</span></div>
+          <div class="auth-input">Москва</div>
+        </div>
+        <div class="auth-btn">Получить код</div>
+        <div class="auth-hint">Код подтверждения будет отправлен на <strong>anna@example.com</strong></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3: OTP -->
+  <div class="screen-wrap">
+    <div class="screen-label">3 · Код из письма</div>
+    <div class="phone">
+      <div class="status-bar"><span class="status-time">9:41</span><div class="status-icons"><svg viewBox="0 0 24 24"><path d="M1 6l5 4 4-3 4 3 5-4" stroke="currentColor" stroke-width="2" fill="none"/></svg><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M22 11v2" stroke="currentColor" stroke-width="2"/></svg></div></div>
+      <div class="nav-bar"><div class="nav-back"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div></div>
+      <div class="auth-body" style="justify-content:flex-start;padding-top:40px;">
+        <div class="auth-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <div class="auth-title">Введите код</div>
+        <div class="auth-subtitle">Код отправлен на <strong>anna@example.com</strong></div>
+        <div class="otp-row">
+          <div class="otp-box filled">3</div>
+          <div class="otp-box filled">7</div>
+          <div class="otp-box filled">1</div>
+          <div class="otp-box active"></div>
+          <div class="otp-box"></div>
+          <div class="otp-box"></div>
+        </div>
+        <div class="otp-timer">Повторная отправка через 00:42</div>
+        <div class="otp-resend" style="color:var(--text-3);">Отправить повторно</div>
+        <div class="auth-btn disabled">Продолжить</div>
+        <div class="auth-hint">Не получили письмо? Проверьте папку «Спам»</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4: Create PIN -->
+  <div class="screen-wrap">
+    <div class="screen-label">4 · Создание PIN-кода</div>
+    <div class="phone">
+      <div class="status-bar"><span class="status-time">9:41</span><div class="status-icons"><svg viewBox="0 0 24 24"><path d="M1 6l5 4 4-3 4 3 5-4" stroke="currentColor" stroke-width="2" fill="none"/></svg><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M22 11v2" stroke="currentColor" stroke-width="2"/></svg></div></div>
+      <div class="auth-body">
+        <div class="auth-icon"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+        <div class="auth-title">Придумайте PIN-код</div>
+        <div class="auth-subtitle" style="margin-bottom:36px;">4-значный код для быстрого входа в приложение</div>
+        <div class="pin-dots-row">
+          <div class="pin-dot filled"></div><div class="pin-dot filled"></div><div class="pin-dot"></div><div class="pin-dot"></div>
+        </div>
+        <div class="numpad">
+          <div class="num-btn">1<span class="num-sub"> </span></div>
+          <div class="num-btn">2<span class="num-sub">ABC</span></div>
+          <div class="num-btn">3<span class="num-sub">DEF</span></div>
+          <div class="num-btn">4<span class="num-sub">GHI</span></div>
+          <div class="num-btn">5<span class="num-sub">JKL</span></div>
+          <div class="num-btn">6<span class="num-sub">MNO</span></div>
+          <div class="num-btn">7<span class="num-sub">PQRS</span></div>
+          <div class="num-btn">8<span class="num-sub">TUV</span></div>
+          <div class="num-btn">9<span class="num-sub">WXYZ</span></div>
+          <div class="num-btn transparent"></div>
+          <div class="num-btn">0</div>
+          <div class="num-btn transparent"><svg viewBox="0 0 24 24"><path d="M21 4H8l-7 8 7 8h13a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z"/><line x1="18" y1="9" x2="12" y2="15"/><line x1="12" y1="9" x2="18" y2="15"/></svg></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5: Confirm PIN (error) -->
+  <div class="screen-wrap">
+    <div class="screen-label">5 · Подтверждение PIN</div>
+    <div class="phone">
+      <div class="status-bar"><span class="status-time">9:41</span><div class="status-icons"><svg viewBox="0 0 24 24"><path d="M1 6l5 4 4-3 4 3 5-4" stroke="currentColor" stroke-width="2" fill="none"/></svg><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M22 11v2" stroke="currentColor" stroke-width="2"/></svg></div></div>
+      <div class="auth-body">
+        <div class="auth-icon" style="background:#FEF0F0;"><svg viewBox="0 0 24 24" style="stroke:#D96B6B;"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+        <div class="auth-title">Повторите PIN-код</div>
+        <div class="auth-subtitle" style="margin-bottom:24px;">Введите код ещё раз для подтверждения</div>
+        <div class="pin-dots-row">
+          <div class="pin-dot filled error"></div><div class="pin-dot filled error"></div><div class="pin-dot filled error"></div><div class="pin-dot filled error"></div>
+        </div>
+        <div class="pin-error">Коды не совпадают. Попробуйте снова</div>
+        <div class="numpad">
+          <div class="num-btn">1<span class="num-sub"> </span></div>
+          <div class="num-btn">2<span class="num-sub">ABC</span></div>
+          <div class="num-btn">3<span class="num-sub">DEF</span></div>
+          <div class="num-btn">4<span class="num-sub">GHI</span></div>
+          <div class="num-btn">5<span class="num-sub">JKL</span></div>
+          <div class="num-btn">6<span class="num-sub">MNO</span></div>
+          <div class="num-btn">7<span class="num-sub">PQRS</span></div>
+          <div class="num-btn">8<span class="num-sub">TUV</span></div>
+          <div class="num-btn">9<span class="num-sub">WXYZ</span></div>
+          <div class="num-btn transparent"></div>
+          <div class="num-btn">0</div>
+          <div class="num-btn transparent"><svg viewBox="0 0 24 24"><path d="M21 4H8l-7 8 7 8h13a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z"/><line x1="18" y1="9" x2="12" y2="15"/><line x1="12" y1="9" x2="18" y2="15"/></svg></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6: Enter PIN (returning user) -->
+  <div class="screen-wrap">
+    <div class="screen-label">6 · Вход по PIN-коду</div>
+    <div class="phone">
+      <div class="status-bar"><span class="status-time">9:41</span><div class="status-icons"><svg viewBox="0 0 24 24"><path d="M1 6l5 4 4-3 4 3 5-4" stroke="currentColor" stroke-width="2" fill="none"/></svg><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M22 11v2" stroke="currentColor" stroke-width="2"/></svg></div></div>
+      <div class="auth-body">
+        <div style="width:56px;height:56px;border-radius:50%;background:var(--primary);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700;color:#fff;margin-bottom:16px;">А</div>
+        <div class="auth-title" style="margin-bottom:36px;">С возвращением!</div>
+        <div class="pin-dots-row">
+          <div class="pin-dot filled"></div><div class="pin-dot filled"></div><div class="pin-dot filled"></div><div class="pin-dot"></div>
+        </div>
+        <div class="numpad">
+          <div class="num-btn">1<span class="num-sub"> </span></div>
+          <div class="num-btn">2<span class="num-sub">ABC</span></div>
+          <div class="num-btn">3<span class="num-sub">DEF</span></div>
+          <div class="num-btn">4<span class="num-sub">GHI</span></div>
+          <div class="num-btn">5<span class="num-sub">JKL</span></div>
+          <div class="num-btn">6<span class="num-sub">MNO</span></div>
+          <div class="num-btn">7<span class="num-sub">PQRS</span></div>
+          <div class="num-btn">8<span class="num-sub">TUV</span></div>
+          <div class="num-btn">9<span class="num-sub">WXYZ</span></div>
+          <div class="num-btn transparent"></div>
+          <div class="num-btn">0</div>
+          <div class="num-btn transparent"><svg viewBox="0 0 24 24"><path d="M21 4H8l-7 8 7 8h13a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z"/><line x1="18" y1="9" x2="12" y2="15"/><line x1="12" y1="9" x2="18" y2="15"/></svg></div>
+        </div>
+        <div style="font-size:13px;color:var(--primary);font-weight:600;margin-top:20px;">Забыли код?</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  let dark = false;
+  function toggleTheme() {
+    dark = !dark;
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : '');
+    document.getElementById('theme-label').textContent = dark ? 'Светлая тема' : 'Тёмная тема';
+  }
+</script>
+</body>
+</html>

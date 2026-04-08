@@ -1,0 +1,392 @@
+/* =====================================================
+   Spirit of Plants — Shared Design System
+   Все цветовые переменные, типографика, общие компоненты
+   ===================================================== */
+
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* =====================================================
+   ЦВЕТОВАЯ СХЕМА — СВЕТЛАЯ ТЕМА
+   Меняйте значения здесь для изменения оформления всего приложения
+   ===================================================== */
+:root {
+  /* Фоны */
+  --bg-page:   #EDECEA;   /* Фон страницы макета */
+  --bg:        #fff7d4;   /* Фон телефона / экрана */
+  --surface:   #FFFFFF;   /* Карточки, панели */
+  --surface-2: #FFF;   /* Вторичные поверхности, поля ввода */
+  --nav-bar:   #FFFFFF;   /* Навбар и таббар */
+  --tab-bar:   #FFFFFF;
+
+  /* Основные цвета бренда */
+  --primary:       #709b50;   /* Основной зелёный */
+  --primary-light: #e1efa8;   /* Светлый фон для primary-элементов */
+  --accent:        #B8935A;   /* Акцентный песочный/золотой */
+
+  /* Текст */
+  --text-1: #1A1A1A;   /* Основной текст */
+  --text-2: #6B6B6B;   /* Второстепенный текст */
+  --text-3: #A8A8A8;   /* Подсказки, метаданные */
+
+  /* Границы и тени */
+  --border: #E4E1D8;
+  --shadow: rgba(0, 0, 0, 0.08);
+
+  /* Семантические цвета */
+  --heart:  #bf4061;   /* Лайки, избранное, ошибки */
+
+  /* Компоненты ленты */
+  --tag-bg:      #EAF1EC;
+  --tag-text:    #3D6B4F;
+  --reaction-bg: #F0EEE9;
+}
+
+/* =====================================================
+   ЦВЕТОВАЯ СХЕМА — ТЁМНАЯ ТЕМА
+   ===================================================== */
+[data-theme="dark"] {
+  --bg-page:   #0E0E0E;
+  --bg:        #141414;
+  --surface:   #212B21;
+  --surface-2: #1B281B;
+  --nav-bar:   #1C1C1C;
+  --tab-bar:   #1C1C1C;
+
+  --primary:       #709b50;
+  --primary-light: #c8cc9f;
+  --accent:        #C4A882;
+
+  --text-1: #F4E8B5;
+  --text-2: #8A8A8A;
+  --text-3: #605A48;
+
+  --border: #3E4C3E;
+  --shadow: rgba(0, 0, 0, 0.3);
+
+  --heart: #D96B6B;
+
+  --tag-bg:      #1C2E22;
+  --tag-text:    #6B9E7E;
+  --reaction-bg: #242424;
+}
+
+/* =====================================================
+   ТИПОГРАФИКА
+   ===================================================== */
+body {
+  font-family: SF Pro Text, Helvetica, Arial, sans-serif;
+  background: var(--bg-page);
+  color: var(--text-1);
+  min-height: 100vh;
+  padding: 32px 24px 60px;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* =====================================================
+   ШАПКА СТРАНИЦЫ МАКЕТА
+   ===================================================== */
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 40px;
+  max-width: 1800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.breadcrumb a {
+  font-size: 14px;
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.breadcrumb span { font-size: 14px; color: var(--text-3); }
+.breadcrumb b    { font-size: 14px; color: var(--text-1); font-weight: 600; }
+
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 6px 14px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-2);
+  transition: all 0.2s;
+  user-select: none;
+}
+
+.theme-toggle:hover { color: var(--text-1); }
+
+/* =====================================================
+   СЕТКА ЭКРАНОВ
+   ===================================================== */
+.section-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-3);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  max-width: 1800px;
+  margin: 0 auto 16px;
+}
+
+.screens-grid {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  max-width: 1800px;
+  margin: 0 auto 48px;
+}
+
+.screen-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.screen-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-3);
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+/* =====================================================
+   ТЕЛЕФОН (РАМКА)
+   ===================================================== */
+.phone {
+  width: 375px;
+  height: 812px;
+  background: var(--bg);
+  border-radius: 44px;
+  overflow: hidden;
+  box-shadow:
+    0 0 0 1px var(--border),
+    0 24px 60px var(--shadow),
+    0 8px 20px var(--shadow);
+  display: flex;
+  flex-direction: column;
+  transition: background 0.3s;
+}
+
+/* =====================================================
+   СТАТУС-БАР
+   ===================================================== */
+.status-bar {
+  height: 44px;
+  background: var(--nav-bar);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  flex-shrink: 0;
+  transition: background 0.3s;
+}
+
+.status-time {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-1);
+}
+
+.status-icons { display: flex; gap: 6px; align-items: center; }
+.status-icons svg { width: 16px; height: 16px; fill: var(--text-1); }
+
+/* =====================================================
+   НАВБАР
+   ===================================================== */
+.nav-bar {
+  height: 52px;
+  background: var(--nav-bar);
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+  transition: background 0.3s, border-color 0.3s;
+  gap: 8px;
+}
+
+.nav-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--text-1);
+  letter-spacing: -0.3px;
+}
+
+.nav-logo {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--primary);
+  letter-spacing: -0.5px;
+}
+
+.nav-spacer { flex: 1; }
+
+.nav-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface-2);
+  flex-shrink: 0;
+}
+
+.nav-btn svg  { width: 16px; height: 16px; stroke: var(--text-2); fill: none; stroke-width: 1.7; }
+.nav-btn--active { background: var(--primary-light); }
+.nav-btn--active svg { stroke: var(--primary); }
+.nav-back svg { width: 20px; height: 20px; stroke: var(--primary); fill: none; stroke-width: 2; }
+
+/* =====================================================
+   ПРОКРУЧИВАЕМАЯ ОБЛАСТЬ
+   ===================================================== */
+.scroll-area {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: none;
+}
+
+.scroll-area::-webkit-scrollbar { display: none; }
+
+/* =====================================================
+   ТАББАР
+   ===================================================== */
+.tab-bar {
+  height: 72px;
+  background: var(--tab-bar);
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: flex-start;
+  padding-top: 10px;
+  flex-shrink: 0;
+  transition: background 0.3s, border-color 0.3s;
+}
+
+.tab {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.tab-icon {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tab-icon svg { width: 22px; height: 22px; stroke: var(--text-3); fill: none; stroke-width: 1.7; }
+.tab.active .tab-icon svg { stroke: var(--primary); }
+
+.tab-label { font-size: 10px; font-weight: 500; color: var(--text-3); }
+.tab.active .tab-label { color: var(--primary); font-weight: 600; }
+
+/* =====================================================
+   ОБЩИЕ КОМПОНЕНТЫ
+   ===================================================== */
+
+/* Аватар (используется в ленте и чате) */
+.post-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+/* Кнопка отправки (используется в комментариях и чате) */
+.send-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.send-btn svg { width: 14px; height: 14px; stroke: #fff; fill: none; stroke-width: 2; }
+
+/* =====================================================
+   КРАСНЫЕ ГОРОШКИ (БЕЙДЖИ УВЕДОМЛЕНИЙ)
+   ===================================================== */
+
+/* Горошек на иконке таб-бара */
+.tab-icon { position: relative; }
+
+.tab-dot {
+  position: absolute;
+  top: 1px;
+  right: 1px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #E53935;
+  border: 1.5px solid var(--tab-bar);
+  pointer-events: none;
+}
+
+/* Горошек нового элемента (пост, товар) */
+.item-new-dot {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #E53935;
+  border: 1.5px solid var(--surface);
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* Горошек нового поста — поверх карточки */
+.feed-post { position: relative; }
+
+/* Разделитель новых сообщений в чате (стиль Telegram) */
+.chat-new-divider {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 2px 12px;
+  font-size: 11px;
+  color: #E53935;
+  font-weight: 600;
+}
+
+.chat-new-divider::before,
+.chat-new-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #E53935;
+  opacity: 0.3;
+}

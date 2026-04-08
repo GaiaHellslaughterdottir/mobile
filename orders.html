@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spirit of Plants — Заказы</title>
+<link rel="stylesheet" href="shared.css">
+<link rel="stylesheet" href="orders.css">
+</head>
+<body>
+
+<div class="page-header">
+  <div class="breadcrumb">
+    <a href="index.html">← Spirit of Plants</a>
+    <span>/</span>
+    <b>Заказы</b>
+  </div>
+  <div class="theme-toggle" onclick="toggleTheme()">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <circle cx="12" cy="12" r="4"/>
+      <line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+      <line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/>
+    </svg>
+    <span id="theme-label">Тёмная тема</span>
+  </div>
+</div>
+
+<div class="section-label">Заказы · 4 экрана</div>
+<div class="screens-grid">
+
+<!-- ==================== 1. СПИСОК ВСЕХ ЗАКАЗОВ ==================== -->
+<div class="screen-wrap">
+  <div class="screen-label">Список заказов</div>
+  <div class="phone">
+    <div class="status-bar"><span class="status-time">9:41</span><div class="status-icons"><svg viewBox="0 0 24 24"><path d="M1 6l5 4 4-3 4 3 5-4" stroke="currentColor" stroke-width="2" fill="none"/></svg><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M22 11v2" stroke="currentColor" stroke-width="2"/></svg></div></div>
+    <div class="nav-bar">
+      <span class="nav-title">Заказы</span>
+      <div class="nav-spacer"></div>
+      <div style="width:28px;height:28px;border-radius:50%;background:var(--primary);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#fff;">А</div>
+    </div>
+    <div class="scroll-area">
+
+      <!-- ТЕКУЩИЕ -->
+      <div class="order-section-title">Текущие · 2</div>
+      <div class="orders-list" style="padding-top:4px;padding-bottom:0;">
+
+        <!-- Заказ №1: Упаковка — 2 товара -->
+        <div class="order-card">
+          <div class="order-card-top">
+            <div class="order-info">
+              <div class="order-number">Заказ №1</div>
+              <div class="order-articles">арт. 1042, 2078</div>
+              <div class="order-date-price">6 апр · 4 300 ₽</div>
+            </div>
+            <div class="order-status order-status--preparing">Упаковка</div>
+          </div>
+          <div class="order-card-bottom">
+            <div class="order-progress">
+              <div class="order-step order-step--done"><div class="order-step-dot"></div><div class="order-step-label">Согласов.</div></div>
+              <div class="order-step-line order-step-line--done"></div>
+              <div class="order-step order-step--done"><div class="order-step-dot"></div><div class="order-step-label">Оплата</div></div>
+              <div class="order-step-line order-step-line--done"></div>
+              <div class="order-step order-step--active"><div class="order-step-dot"></div><div class="order-step-label">Упаковка</div></div>
+              <div class="order-step-line"></div>
+              <div class="order-step"><div class="order-step-dot"></div><div class="order-step-label">Отправлен</div></div>
+              <div class="order-step-line"></div>
+              <div class="order-step"><div class="order-step-dot"></div><div class="order-step-label">Вручение</div></div>
+              <div class="order-step-line"></div>
+              <div class="order-step"><div class="order-step-dot"></div><div class="order-step-label">Получен</div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Заказ №2: Согласование — 1 товар -->
+        <div class="order-card">
+          <div class="order-card-top">
+            <div class="order-info">
+              <div class="order-number">Заказ №2</div>
+              <div class="order-articles">арт. 1067</div>
+              <div class="order-date-price">7 апр · 4 200 ₽</div>
+            </div>
+            <div class="order-status order-status--agree">Согласование</div>
+          </div>
+          <div class="order-card-bottom">
+            <div class="order-progress">
+              <div class="order-step order-step--active"><div class="order-step-dot"></div><div class="order-step-label">Согласов.</div></div>
+              <div class="order-step-line"></div>
+              <div class="order-step"><div class="order-step-dot"></div><div class="order-step-label">Оплата</div></div>
+              <div class="order-step-line"></div>
+              <div class="order-step"><div class="order-step-dot"></div><div class="order-step-label">Упаковка</div></div>
+              <div class="order-step-line"></div>
+              <div class="order-step"><div class="order-step-dot"></div><div class="order-step-label">Отправлен</div></div>
+              <div class="order-step-line"></div>
+              <div class="order-step"><div class="order-step-dot"></div><div class="order-step-label">Вручение</div></div>
+              <div class="order-step-line"></div>
+              <div class="order-step"><div class="order-step-dot"></div><div class="order-step-label">Получен</div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ЗАВЕРШЁННЫЕ -->
+      <div class="order-section-title" style="padding-top:18px;">Завершённые · 3</div>
+      <div class="orders-list" style="padding-top:4px;">
+
+        <!-- Заказ №3: Получен — без отзыва → показываем кнопку -->
+        <div class="order-card">
+          <div class="order-card-top">
+            <div class="order-info">
+              <div class="order-number">Заказ №3</div>
+              <div class="order-articles">арт. 1042, 3022</div>
+              <div class="order-date-price">12 мар</div>
+            </div>
+            <div class="order-status order-status--done">Получен</div>
+          </div>
+          <div class="order-completed-footer">
+            <div class="order-completed-price">3 450 ₽</div>
+            <div class="order-review-btn">
+              <svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+              Оставить отзыв
+            </div>
+          </div>
+        </div>
+
+        <!-- Заказ №4: Получен — без отзыва → показываем кнопку -->
+        <div class="order-card">
+          <div class="order-card-top">
+            <div class="order-info">
+              <div class="order-number">Заказ №4</div>
+              <div class="order-articles">арт. 2078</div>
+              <div class="order-date-price">8 фев</div>
+            </div>
+            <div class="order-status order-status--done">Получен</div>
+          </div>
+          <div class="order-completed-footer">
+            <div class="order-completed-price">1 500 ₽</div>
+            <div class="order-review-btn">
+              <svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+              Оставить отзыв
+            </div>
+          </div>
+        </div>
+
+        <!-- Заказ №5: Получен — отзыв уже оставлен → кнопки нет -->
+        <div class="order-card">
+          <div class="order-card-top">
+            <div class="order-info">
+              <div class="order-number">Заказ №5</div>
+              <div class="order-articles">арт. 3015</div>
+              <div class="order-date-price">2 янв</div>
+            </div>
+            <div class="order-status order-status--done">Получен</div>
+          </div>
+          <div class="order-completed-footer">
+            <div class="order-completed-price">800 ₽</div>
+            <!-- Отзыв уже оставлен — кнопки нет -->
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+    <div class="tab-bar">
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div><div class="tab-label">Лента</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/></svg></div><div class="tab-label">Магазин</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div class="tab-label">Чат</div></div>
+      <div class="tab active"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg><span class="tab-dot"></span></div><div class="tab-label">Заказы</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><div class="tab-label">Отзывы</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== 2. НЕТ ЗАКАЗОВ ==================== -->
+<div class="screen-wrap">
+  <div class="screen-label">Нет заказов</div>
+  <div class="phone">
+    <div class="status-bar"><span class="status-time">9:41</span><div class="status-icons"><svg viewBox="0 0 24 24"><path d="M1 6l5 4 4-3 4 3 5-4" stroke="currentColor" stroke-width="2" fill="none"/></svg><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M22 11v2" stroke="currentColor" stroke-width="2"/></svg></div></div>
+    <div class="nav-bar">
+      <span class="nav-title">Заказы</span>
+      <div class="nav-spacer"></div>
+      <div style="width:28px;height:28px;border-radius:50%;background:var(--primary);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#fff;">А</div>
+    </div>
+    <div class="scroll-area">
+      <div class="orders-empty">
+        <div class="orders-empty-icon">📦</div>
+        <div class="orders-empty-title">Заказов пока нет</div>
+        <div class="orders-empty-sub">Когда вы оформите заказ через чат, он появится здесь и вы сможете отслеживать его статус</div>
+      </div>
+    </div>
+    <div class="tab-bar">
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div><div class="tab-label">Лента</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/></svg></div><div class="tab-label">Магазин</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div class="tab-label">Чат</div></div>
+      <div class="tab active"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div><div class="tab-label">Заказы</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><div class="tab-label">Отзывы</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== 3. КАРТОЧКА ЗАКАЗА ==================== -->
+<div class="screen-wrap">
+  <div class="screen-label">Карточка заказа</div>
+  <div class="phone">
+    <div class="status-bar"><span class="status-time">9:41</span><div class="status-icons"><svg viewBox="0 0 24 24"><path d="M1 6l5 4 4-3 4 3 5-4" stroke="currentColor" stroke-width="2" fill="none"/></svg><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M22 11v2" stroke="currentColor" stroke-width="2"/></svg></div></div>
+    <div class="nav-bar">
+      <div class="nav-back"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+      <span class="nav-title">Заказ №1</span>
+      <div class="nav-spacer"></div>
+      <div style="width:28px;height:28px;border-radius:50%;background:var(--primary);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#fff;">А</div>
+    </div>
+    <div class="scroll-area">
+
+      <!-- Прогресс-трекер -->
+      <div style="background:var(--surface);border-bottom:1px solid var(--border);padding:14px;">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;">
+          <div style="font-size:12px;color:var(--text-3);">6 апр 2026</div>
+          <div class="order-status order-status--preparing">Упаковка</div>
+        </div>
+        <div class="order-progress">
+          <div class="order-step order-step--done"><div class="order-step-dot"></div><div class="order-step-label">Согласов.</div></div>
+          <div class="order-step-line order-step-line--done"></div>
+          <div class="order-step order-step--done"><div class="order-step-dot"></div><div class="order-step-label">Оплата</div></div>
+          <div class="order-step-line order-step-line--done"></div>
+          <div class="order-step order-step--active"><div class="order-step-dot"></div><div class="order-step-label">Упаковка</div></div>
+          <div class="order-step-line"></div>
+          <div class="order-step"><div class="order-step-dot"></div><div class="order-step-label">Отправлен</div></div>
+          <div class="order-step-line"></div>
+          <div class="order-step"><div class="order-step-dot"></div><div class="order-step-label">Вручение</div></div>
+          <div class="order-step-line"></div>
+          <div class="order-step"><div class="order-step-dot"></div><div class="order-step-label">Получен</div></div>
+        </div>
+      </div>
+
+      <!-- Список товаров -->
+      <div class="order-detail-section-title">Товары в заказе · 2</div>
+
+      <div class="order-detail-item">
+        <div class="order-detail-thumb" style="background:#C4D8C4;">🌿</div>
+        <div class="order-detail-info">
+          <div class="order-detail-name">Монстера Делициоза</div>
+          <div class="order-detail-meta">арт. 1042 · 2 800 ₽</div>
+        </div>
+        <div class="order-detail-chevron"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+      </div>
+
+      <div class="order-detail-item">
+        <div class="order-detail-thumb" style="background:#C8C0B4;">🪴</div>
+        <div class="order-detail-info">
+          <div class="order-detail-name">Алоказия Амазоника</div>
+          <div class="order-detail-meta">арт. 2078 · 1 500 ₽</div>
+        </div>
+        <div class="order-detail-chevron"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+      </div>
+
+      <!-- Итого -->
+      <div class="order-detail-total">
+        <span class="order-detail-total-label">Итого</span>
+        <span>4 300 ₽</span>
+      </div>
+
+      <div style="height:16px;"></div>
+    </div>
+    <div class="tab-bar">
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div><div class="tab-label">Лента</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/></svg></div><div class="tab-label">Магазин</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div class="tab-label">Чат</div></div>
+      <div class="tab active"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg><span class="tab-dot"></span></div><div class="tab-label">Заказы</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><div class="tab-label">Отзывы</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== 4. НАПИСАТЬ ОТЗЫВ ==================== -->
+<div class="screen-wrap">
+  <div class="screen-label">Написать отзыв</div>
+  <div class="phone">
+    <div class="status-bar"><span class="status-time">9:41</span><div class="status-icons"><svg viewBox="0 0 24 24"><path d="M1 6l5 4 4-3 4 3 5-4" stroke="currentColor" stroke-width="2" fill="none"/></svg><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M22 11v2" stroke="currentColor" stroke-width="2"/></svg></div></div>
+    <div class="nav-bar">
+      <div class="nav-back"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+      <span class="nav-title">Написать отзыв</span>
+      <div class="nav-spacer"></div>
+      <div style="width:28px;height:28px;border-radius:50%;background:var(--primary);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#fff;">А</div>
+    </div>
+    <div class="scroll-area">
+
+      <!-- Блок заказа -->
+      <div class="write-review-order-block">
+        <div class="write-review-order-num">Заказ №3 · 12 мар 2026</div>
+        <div class="write-review-order-items">Монстера Делициоза, Сингониум Неон</div>
+      </div>
+
+      <!-- Оценка -->
+      <div class="wr-section">
+        <div class="wr-label">Оценка</div>
+        <div class="wr-stars">
+          <span class="wr-star active">★</span>
+          <span class="wr-star active">★</span>
+          <span class="wr-star active">★</span>
+          <span class="wr-star active">★</span>
+          <span class="wr-star active">★</span>
+        </div>
+        <div class="wr-star-hint">Отлично</div>
+      </div>
+
+      <!-- Текст -->
+      <div class="wr-section" style="padding-top:14px;">
+        <div class="wr-label">Ваш отзыв</div>
+        <div class="wr-textarea">Растения приехали в отличном состоянии! Упаковка плотная, листья целые...</div>
+        <div class="wr-photo-btn">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          Добавить фото (до 3 штук)
+        </div>
+        <div class="wr-submit">Опубликовать отзыв</div>
+      </div>
+
+      <div style="height:16px;"></div>
+    </div>
+    <div class="tab-bar">
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div><div class="tab-label">Лента</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/></svg></div><div class="tab-label">Магазин</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div class="tab-label">Чат</div></div>
+      <div class="tab active"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg><span class="tab-dot"></span></div><div class="tab-label">Заказы</div></div>
+      <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><div class="tab-label">Отзывы</div></div>
+    </div>
+  </div>
+</div>
+
+</div><!-- /screens-grid -->
+
+<script>
+function toggleTheme() {
+  const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+  document.documentElement.setAttribute('data-theme', isDark ? '' : 'dark');
+  document.getElementById('theme-label').textContent = isDark ? 'Тёмная тема' : 'Светлая тема';
+}
+</script>
+
+</body>
+</html>

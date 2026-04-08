@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spirit of Plants — Лента</title>
+<link rel="stylesheet" href="shared.css">
+<link rel="stylesheet" href="feed.css">
+</head>
+<body>
+
+<div class="page-header">
+  <div class="breadcrumb">
+    <a href="index.html">← Spirit of Plants</a>
+    <span>/</span>
+    <b>Лента</b>
+  </div>
+  <div class="theme-toggle" onclick="toggleTheme()">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <circle cx="12" cy="12" r="4"/>
+      <line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+      <line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/>
+    </svg>
+    <span id="theme-label">Тёмная тема</span>
+  </div>
+</div>
+
+<div class="section-label">Лента и комментарии · 3 экрана</div>
+<div class="screens-grid">
+
+  <!-- FEED -->
+  <div class="screen-wrap">
+    <div class="screen-label">Лента постов</div>
+    <div class="phone">
+      <div class="status-bar"><span class="status-time">9:41</span><div class="status-icons"><svg viewBox="0 0 24 24"><path d="M1 6l5 4 4-3 4 3 5-4" stroke="currentColor" stroke-width="2" fill="none"/></svg><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M22 11v2" stroke="currentColor" stroke-width="2"/></svg></div></div>
+      <div class="nav-bar">
+        <!-- Иконка избранного — по клику показываются только сохранённые посты -->
+        <div class="nav-btn"><svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+        <div class="nav-spacer"></div>
+        <div style="width:28px;height:28px;border-radius:50%;background:var(--primary);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;">А</div>
+      </div>
+      <div class="scroll-area">
+
+        <!-- Новый пост — горошек в правом верхнем углу карточки -->
+        <div class="feed-post">
+          <span class="item-new-dot"></span>
+          <div class="post-header">
+            <div class="post-avatar">S</div>
+            <div class="post-meta"><div class="post-author">Spirit of Plants</div><div class="post-date">сегодня, 11:30</div></div>
+            <div class="post-bookmark active"><svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+          </div>
+          <div class="post-images-grid">
+            <div class="img-slot" style="background:#C8DCC0;"><div style="font-size:36px;opacity:0.5;">🌿</div></div>
+            <div class="img-slot" style="background:#D4C5B0;"><div style="font-size:36px;opacity:0.5;">🪴</div></div>
+            <div class="img-slot" style="background:#B8CCBA;"><div style="font-size:36px;opacity:0.5;">🌱</div></div>
+            <div class="img-slot" style="background:#C2D4C8;"><div style="font-size:36px;opacity:0.5;">🌿</div><div class="img-more-overlay">+6</div></div>
+          </div>
+          <div class="post-body">
+            <div class="post-tags"><span class="tag">монстера</span><span class="tag">поступление</span></div>
+            <div class="post-text">Новое поступление монстер — от компактных до крупных экземпляров. Каждое растение выращено с заботой. <span class="more">Читать далее...</span></div>
+          </div>
+          <div class="post-reactions">
+            <div class="reaction-chip active"><span>❤️</span><span class="reaction-count">48</span></div>
+            <div class="reaction-chip"><span>🔥</span><span class="reaction-count">21</span></div>
+            <div class="reaction-chip"><span>😍</span><span class="reaction-count">14</span></div>
+            <div class="reaction-chip"><span>👏</span><span class="reaction-count">7</span></div>
+            <div class="reaction-add">+</div>
+          </div>
+          <div class="post-views-row">
+            <div class="post-views"><svg viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg><span>1 234</span></div>
+          </div>
+          <div class="post-comments-btn"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>47 комментариев</div>
+        </div>
+
+        <div class="feed-post">
+          <div class="post-header">
+            <div class="post-avatar">S</div>
+            <div class="post-meta"><div class="post-author">Spirit of Plants</div><div class="post-date">вчера, 17:00</div></div>
+            <div class="post-bookmark"><svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+          </div>
+          <div style="width:100%;aspect-ratio:16/9;background:#B8CCB8;display:flex;align-items:center;justify-content:center;font-size:60px;opacity:0.4;">🌿</div>
+          <div class="post-body">
+            <div class="post-tags"><span class="tag">уход</span><span class="tag">алоказия</span></div>
+            <div class="post-text">Алоказия любит яркий рассеянный свет. Поливайте умеренно, давая верхнему слою просохнуть.</div>
+          </div>
+          <div class="post-reactions">
+            <div class="reaction-chip"><span>❤️</span><span class="reaction-count">23</span></div>
+            <div class="reaction-chip"><span>👍</span><span class="reaction-count">11</span></div>
+            <div class="reaction-add">+</div>
+          </div>
+          <div class="post-views-row">
+            <div class="post-views"><svg viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg><span>876</span></div>
+          </div>
+          <div class="post-comments-btn"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>5 комментариев</div>
+        </div>
+
+        <div class="feed-post">
+          <div class="post-header">
+            <div class="post-avatar">S</div>
+            <div class="post-meta"><div class="post-author">Spirit of Plants</div><div class="post-date">3 апр, 10:15</div></div>
+            <div class="post-bookmark"><svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+          </div>
+          <div class="post-body" style="padding-top:4px;">
+            <div class="post-tags"><span class="tag">сингониум</span></div>
+            <div class="post-text">Сингониум — идеальное растение для начинающих. Неприхотлив, быстро растёт и отлично очищает воздух. Есть в наличии — спрашивайте в чате!</div>
+          </div>
+          <div class="post-reactions">
+            <div class="reaction-chip"><span>❤️</span><span class="reaction-count">17</span></div>
+            <div class="reaction-add">+</div>
+          </div>
+          <div class="post-views-row">
+            <div class="post-views"><svg viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg><span>542</span></div>
+          </div>
+          <div class="post-comments-btn"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>3 комментария</div>
+        </div>
+        <div style="height:16px;"></div>
+      </div>
+      <div class="tab-bar">
+        <!-- Горошек на Ленте: есть непросмотренный пост -->
+        <div class="tab active"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span class="tab-dot"></span></div><div class="tab-label">Лента</div></div>
+        <!-- Горошек на Магазине: 1 новый товар -->
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/></svg><span class="tab-dot"></span></div><div class="tab-label">Магазин</div></div>
+        <!-- Горошек на Чате: 3 новых сообщения -->
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span class="tab-dot"></span></div><div class="tab-label">Чат</div></div>
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div><div class="tab-label">Заказы</div></div>
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><div class="tab-label">Отзывы</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- COMMENTS -->
+  <div class="screen-wrap">
+    <div class="screen-label">Комментарии</div>
+    <div class="phone">
+      <div class="status-bar"><span class="status-time">9:41</span><div class="status-icons"><svg viewBox="0 0 24 24"><path d="M1 6l5 4 4-3 4 3 5-4" stroke="currentColor" stroke-width="2" fill="none"/></svg><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M22 11v2" stroke="currentColor" stroke-width="2"/></svg></div></div>
+      <div class="nav-bar">
+        <div class="nav-back"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+        <span class="nav-title">Комментарии · 47</span>
+        <div class="nav-spacer"></div>
+        <div style="width:28px;height:28px;border-radius:50%;background:var(--primary);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;">А</div>
+      </div>
+      <div class="post-preview">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px;">
+          <div class="post-avatar" style="width:26px;height:26px;font-size:10px;">S</div>
+          <span style="font-size:12px;font-weight:700;color:var(--text-1);">Spirit of Plants</span>
+          <span style="font-size:11px;color:var(--text-3);">· 11:30</span>
+        </div>
+        <div style="font-size:13px;color:var(--text-2);line-height:1.45;">Новое поступление монстер — от компактных до крупных экземпляров...</div>
+        <div class="post-reactions" style="padding:8px 0 0;">
+          <div class="reaction-chip active"><span>❤️</span><span class="reaction-count">48</span></div>
+          <div class="reaction-chip"><span>🔥</span><span class="reaction-count">21</span></div>
+          <div class="reaction-chip"><span>😍</span><span class="reaction-count">14</span></div>
+          <div class="reaction-add">+</div>
+        </div>
+      </div>
+      <div class="scroll-area">
+        <div class="comments-list">
+
+          <div class="comment">
+            <div class="c-avatar" style="background:#A0B8C8;">МС</div>
+            <div class="c-body">
+              <div class="c-header"><span class="c-name">Мария С.</span><span class="c-time">11:45</span></div>
+              <div class="c-text">Красота! Давно хочу монстеру, наконец-то буду брать 🌿</div>
+              <div class="c-actions">
+                <div class="c-action liked"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>12</div>
+                <div class="c-reply-link">Ответить</div>
+              </div>
+              <div class="replies">
+                <div class="reply">
+                  <div class="r-avatar green">S</div>
+                  <div class="r-body">
+                    <div class="r-name">Spirit of Plants <span class="r-mention">@Мария</span></div>
+                    <div class="r-text">Отличный выбор! Напишите нам в чат, поможем подобрать размер 🙌</div>
+                    <div class="r-actions"><div class="r-action">❤️ 5</div><div class="r-action" style="color:var(--primary);font-weight:600;">Ответить</div></div>
+                  </div>
+                </div>
+                <div class="reply">
+                  <div class="r-avatar" style="background:#C4A8C0;">АК</div>
+                  <div class="r-body">
+                    <div class="r-name">Алина К. <span class="r-mention">@Мария</span></div>
+                    <div class="r-text">Тоже хочу, давай вместе возьмём!</div>
+                    <div class="r-actions"><div class="r-action">❤️ 2</div><div class="r-action" style="color:var(--primary);font-weight:600;">Ответить</div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="comment">
+            <div class="c-avatar" style="background:#C4B8A0;">ИВ</div>
+            <div class="c-body">
+              <div class="c-header"><span class="c-name">Иван В.</span><span class="c-time">12:03</span></div>
+              <div class="c-text">А доставка в Питер есть? Как упаковываете для пересылки?</div>
+              <div class="c-actions">
+                <div class="c-action"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>4</div>
+                <div class="c-reply-link">Ответить</div>
+              </div>
+              <div class="replies">
+                <div class="reply">
+                  <div class="r-avatar green">S</div>
+                  <div class="r-body">
+                    <div class="r-name">Spirit of Plants <span class="r-mention">@Иван</span></div>
+                    <div class="r-text">Да, отправляем по всей России! Упаковка плотная, с термослоем. Подробности — в чате 📦</div>
+                    <div class="r-actions"><div class="r-action">❤️ 8</div><div class="r-action" style="color:var(--primary);font-weight:600;">Ответить</div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="chat-new-divider">2 новых комментария</div>
+
+          <div class="comment">
+            <div class="c-avatar" style="background:#A8C4B0;">ОН</div>
+            <div class="c-body">
+              <div class="c-header"><span class="c-name">Ольга Н.</span><span class="c-time">13:22</span></div>
+              <div class="c-text">Купила у вас монстеру месяц назад — уже два новых листа 😍 Спасибо!</div>
+              <div class="c-actions">
+                <div class="c-action liked"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>31</div>
+                <div class="c-reply-link">Ответить</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div class="comment-input-bar">
+        <div class="c-avatar" style="width:28px;height:28px;font-size:10px;background:#A0B8C8;flex-shrink:0;">АС</div>
+        <div class="comment-input">Написать комментарий...</div>
+        <div class="send-btn"><svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ИЗБРАННОЕ — фильтрованная лента (только сохранённые посты) -->
+  <div class="screen-wrap">
+    <div class="screen-label">Избранное (фильтр активен)</div>
+    <div class="phone">
+      <div class="status-bar"><span class="status-time">9:41</span><div class="status-icons"><svg viewBox="0 0 24 24"><path d="M1 6l5 4 4-3 4 3 5-4" stroke="currentColor" stroke-width="2" fill="none"/></svg><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M22 11v2" stroke="currentColor" stroke-width="2"/></svg></div></div>
+      <div class="nav-bar">
+        <!-- Иконка активна — заполненная, зелёная -->
+        <div class="nav-btn nav-btn--active"><svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" fill="var(--primary)" stroke="var(--primary)"/></svg></div>
+        <div class="nav-spacer"></div>
+        <div style="width:28px;height:28px;border-radius:50%;background:var(--primary);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;">А</div>
+      </div>
+      <div class="scroll-area">
+        <!-- Заголовок фильтра -->
+        <div style="padding:10px 14px 4px;font-size:12px;font-weight:600;color:var(--primary);">Избранные посты · 2</div>
+
+        <!-- Пост 1 (сохранён — bookmark active) -->
+        <div class="feed-post">
+          <div class="post-header">
+            <div class="post-avatar">S</div>
+            <div class="post-meta"><div class="post-author">Spirit of Plants</div><div class="post-date">сегодня, 11:30</div></div>
+            <div class="post-bookmark active"><svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+          </div>
+          <div class="post-images-grid">
+            <div class="img-slot" style="background:#C8DCC0;"><div style="font-size:36px;opacity:0.5;">🌿</div></div>
+            <div class="img-slot" style="background:#D4C5B0;"><div style="font-size:36px;opacity:0.5;">🪴</div></div>
+            <div class="img-slot" style="background:#B8CCBA;"><div style="font-size:36px;opacity:0.5;">🌱</div></div>
+            <div class="img-slot" style="background:#C2D4C8;"><div style="font-size:36px;opacity:0.5;">🌿</div><div class="img-more-overlay">+6</div></div>
+          </div>
+          <div class="post-body">
+            <div class="post-tags"><span class="tag">монстера</span><span class="tag">поступление</span></div>
+            <div class="post-text">Новое поступление монстер — от компактных до крупных экземпляров. <span class="more">Читать далее...</span></div>
+          </div>
+          <div class="post-reactions">
+            <div class="reaction-chip active"><span>❤️</span><span class="reaction-count">48</span></div>
+            <div class="reaction-chip"><span>🔥</span><span class="reaction-count">21</span></div>
+            <div class="reaction-add">+</div>
+          </div>
+          <div class="post-views-row">
+            <div class="post-views"><svg viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg><span>1 234</span></div>
+          </div>
+          <div class="post-comments-btn"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>47 комментариев</div>
+        </div>
+
+        <!-- Пост 2 (сохранён) -->
+        <div class="feed-post">
+          <div class="post-header">
+            <div class="post-avatar">S</div>
+            <div class="post-meta"><div class="post-author">Spirit of Plants</div><div class="post-date">5 апр, 10:15</div></div>
+            <div class="post-bookmark active"><svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></div>
+          </div>
+          <div class="post-body" style="padding-top:4px;">
+            <div class="post-tags"><span class="tag">уход</span><span class="tag">советы</span></div>
+            <div class="post-text">Как правильно поливать монстеру в период активного роста? Наш опыт за 3 года выращивания...</div>
+          </div>
+          <div class="post-reactions">
+            <div class="reaction-chip"><span>❤️</span><span class="reaction-count">31</span></div>
+            <div class="reaction-chip"><span>👍</span><span class="reaction-count">12</span></div>
+            <div class="reaction-add">+</div>
+          </div>
+          <div class="post-views-row">
+            <div class="post-views"><svg viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg><span>643</span></div>
+          </div>
+          <div class="post-comments-btn"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>8 комментариев</div>
+        </div>
+
+        <div style="height:16px;"></div>
+      </div>
+      <div class="tab-bar">
+        <div class="tab active"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div><div class="tab-label">Лента</div></div>
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/></svg></div><div class="tab-label">Магазин</div></div>
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div class="tab-label">Чат</div></div>
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div><div class="tab-label">Заказы</div></div>
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><div class="tab-label">Отзывы</div></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  let dark = false;
+  function toggleTheme() {
+    dark = !dark;
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : '');
+    document.getElementById('theme-label').textContent = dark ? 'Светлая тема' : 'Тёмная тема';
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,381 @@
+/* =====================================================
+   Spirit of Plants — shop.css
+   Магазин, карточка товара и чат с продавцом
+   ===================================================== */
+
+/* =====================================================
+   КАТАЛОГ
+   ===================================================== */
+
+/* Строка поиска */
+.search-bar {
+  margin: 12px 12px 0;
+  background: var(--surface);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  padding: 10px 12px;
+  gap: 8px;
+  transition: background 0.3s, border-color 0.3s;
+}
+
+.search-bar svg { width: 16px; height: 16px; stroke: var(--text-3); fill: none; stroke-width: 1.7; flex-shrink: 0; }
+.search-bar span { font-size: 14px; color: var(--text-3); }
+
+/* Фильтры по видам */
+.filter-row {
+  display: flex;
+  gap: 8px;
+  padding: 10px 12px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.filter-row::-webkit-scrollbar { display: none; }
+
+.filter-chip {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-2);
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.filter-chip.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+/* Заголовок секции */
+.shop-section-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-1);
+  padding: 4px 14px 10px;
+}
+
+/* Сетка товаров */
+.products-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 0 12px 12px;
+}
+
+/* Карточка товара в каталоге */
+.product-card {
+  background: var(--surface);
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  transition: background 0.3s, border-color 0.3s;
+}
+
+.product-img {
+  width: 100%;
+  aspect-ratio: 3/4;
+  background: var(--surface-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.product-img-placeholder { font-size: 44px; opacity: 0.4; }
+
+/* Кнопка избранного (bookmark) в каталоге */
+.wishlist-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 28px;
+  height: 28px;
+  background: var(--surface);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px var(--shadow);
+}
+
+.wishlist-btn svg { width: 14px; height: 14px; stroke: var(--text-2); fill: none; stroke-width: 1.7; }
+/* Активное желаемое — красное сердечко */
+.wishlist-btn.active svg { stroke: var(--heart); fill: var(--heart); }
+
+.product-info { padding: 10px 10px 10px; }
+.product-species { font-size: 10px; color: var(--primary); font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 3px; }
+.product-name { font-size: 13px; font-weight: 600; color: var(--text-1); line-height: 1.3; margin-bottom: 2px; }
+
+/* Артикул (вместо размера горшка) */
+.product-sku { font-size: 11px; color: var(--text-3); margin-bottom: 6px; }
+
+.product-price { font-size: 15px; font-weight: 600; color: var(--text-1); margin-bottom: 6px; }
+.product-price span { font-size: 11px; font-weight: 500; color: var(--text-3); margin-left: 2px; }
+
+/* Отметки интереса в карточке каталога */
+.product-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.product-stat {
+  font-size: 10px;
+  color: var(--text-3);
+  line-height: 1.4;
+}
+
+/* =====================================================
+   СТАТУСЫ: БРОНЬ И ПРОДАНО
+   ===================================================== */
+
+/* Заголовок секции — цветовые варианты */
+.shop-section-title--reserved { color: var(--primary); }
+.shop-section-title--sold { color: var(--text-3); }
+
+/* Карточка забронированного товара */
+.product-card--reserved {
+  border-color: var(--primary);
+}
+
+/* Карточка проданного товара — затемнена, не кликабельна */
+.product-card--sold {
+  opacity: 0.6;
+  filter: saturate(0.4);
+  cursor: default;
+  pointer-events: none;
+}
+
+/* Бейдж статуса поверх изображения (полоса снизу) */
+.product-status-badge {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 6px 0;
+  text-align: center;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.product-status-badge--reserved {
+  background: rgba(61, 107, 79, 0.82);
+  color: #fff;
+}
+
+[data-theme="dark"] .product-status-badge--reserved {
+  background: rgba(107, 158, 126, 0.88);
+}
+
+.product-status-badge--sold {
+  background: rgba(50, 50, 50, 0.72);
+  color: #fff;
+}
+
+/* =====================================================
+   КАРТОЧКА ТОВАРА (ДЕТАЛЬНАЯ СТРАНИЦА)
+   ===================================================== */
+
+.product-detail-img {
+  width: 100%;
+  aspect-ratio: 1;
+  background: var(--surface-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 80px;
+  opacity: 0.35;
+  position: relative;
+  flex-shrink: 0;
+}
+
+/* Точки пагинации галереи */
+.pd-dots {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 5px;
+}
+
+.pd-dot { width: 5px; height: 5px; border-radius: 50%; background: rgba(255,255,255,0.6); }
+.pd-dot.active { background: #fff; width: 14px; border-radius: 3px; }
+
+/* Кнопка «Избранное» в навбаре карточки товара */
+.pd-fav-btn svg { stroke: var(--text-2); }
+
+.pd-body { padding: 16px 16px 0; }
+.pd-species { font-size: 11px; font-weight: 600; color: var(--primary); text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 4px; }
+.pd-name { font-size: 22px; font-weight: 600; color: var(--text-1); letter-spacing: -0.5px; line-height: 1.2; margin-bottom: 4px; }
+
+/* Артикул (вместо латинского названия) */
+.pd-sku { font-size: 12px; color: var(--text-3); margin-bottom: 14px; }
+
+/* Строка с ценой — только цена, без сердечка и примечания */
+.pd-price-row { margin-bottom: 14px; }
+.pd-price { font-size: 26px; font-weight: 600; color: var(--text-1); letter-spacing: -0.5px; }
+
+/* Отметки интереса на детальной странице */
+.pd-interest-row {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+  padding: 10px 12px;
+  background: var(--surface-2);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.pd-interest-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: var(--text-2);
+}
+
+.pd-interest-item svg { stroke: var(--text-3); flex-shrink: 0; }
+.pd-interest-item span { color: var(--text-2); }
+.pd-interest-item b { color: var(--text-1); font-weight: 600; }
+
+.pd-desc-title { font-size: 14px; font-weight: 600; color: var(--text-1); margin-bottom: 6px; }
+.pd-desc { font-size: 13px; line-height: 1.6; color: var(--text-2); }
+
+/* Баннер БРОНЬ в карточке товара (между галереей и названием) */
+.pd-reserved-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 16px;
+  background: var(--primary-light);
+  border-top: 1px solid var(--primary);
+  border-bottom: 1px solid var(--primary);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--primary);
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+.pd-reserved-banner svg { stroke: var(--primary); }
+
+/* CTA — «Связаться с продавцом» */
+.pd-cta {
+  margin: 16px 16px 0;
+  background: var(--primary);
+  border-radius: 14px;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.pd-cta svg { width: 18px; height: 18px; stroke: #fff; fill: none; stroke-width: 2; }
+
+/* CTA для забронированного — приглушённый цвет */
+.pd-cta--reserved {
+  background: var(--surface-2);
+  color: var(--primary);
+  border: 1.5px solid var(--primary);
+}
+
+.pd-cta--reserved svg { stroke: var(--primary); }
+
+/* =====================================================
+   ЧАТ С ПРОДАВЦОМ
+   ===================================================== */
+
+.chat-messages {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.msg {
+  max-width: 80%;
+  padding: 10px 13px;
+  border-radius: 18px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text-1);
+}
+
+.msg-in {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-bottom-left-radius: 5px;
+  align-self: flex-start;
+  transition: background 0.3s, border-color 0.3s;
+}
+
+.msg-out {
+  background: var(--primary);
+  color: #fff;
+  border-bottom-right-radius: 5px;
+  align-self: flex-end;
+}
+
+.msg-time { font-size: 10px; color: var(--text-3); margin-top: 4px; text-align: right; }
+.msg-out .msg-time { color: rgba(255, 255, 255, 0.6); }
+.msg-sender { font-size: 11px; font-weight: 600; color: var(--primary); margin-bottom: 3px; }
+
+.chat-date-divider { text-align: center; font-size: 11px; color: var(--text-3); margin: 8px 0; }
+
+/* Стандартное поле ввода (одна строка) */
+.chat-input-bar {
+  padding: 10px 12px;
+  background: var(--nav-bar);
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  transition: background 0.3s, border-color 0.3s;
+}
+
+.chat-input {
+  flex: 1;
+  border-radius: 22px;
+  padding: 9px 14px;
+  font-size: 14px;
+  color: var(--text-3);
+  border: 1px solid var(--border);
+  transition: background 0.3s;
+}
+
+/* Расширенное поле ввода — до ~20% высоты экрана (812px × 0.20 ≈ 162px) */
+.chat-input-bar--expanded {
+  align-items: flex-end;
+  padding-bottom: 12px;
+}
+
+.chat-input--expanded {
+  border-radius: 16px;
+  padding: 10px 14px;
+  min-height: 80px;
+  max-height: 162px;
+  color: var(--text-1);
+  line-height: 1.5;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+
+.chat-input--expanded::-webkit-scrollbar { display: none; }

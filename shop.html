@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spirit of Plants — Магазин и чат</title>
+<link rel="stylesheet" href="shared.css">
+<link rel="stylesheet" href="shop.css">
+</head>
+<body>
+
+<div class="page-header">
+  <div class="breadcrumb">
+    <a href="index.html">← Spirit of Plants</a>
+    <span>/</span>
+    <b>Магазин и чат</b>
+  </div>
+  <div class="theme-toggle" onclick="toggleTheme()">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <circle cx="12" cy="12" r="4"/>
+      <line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+      <line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/>
+    </svg>
+    <span id="theme-label">Тёмная тема</span>
+  </div>
+</div>
+
+<div class="section-label">Магазин и чат с продавцом · 5 экранов</div>
+<div class="screens-grid">
+
+  <!-- ==================== КАТАЛОГ ==================== -->
+  <div class="screen-wrap">
+    <div class="screen-label">Каталог товаров</div>
+    <div class="phone">
+      <div class="status-bar">
+        <span class="status-time">9:41</span>
+        <div class="status-icons">
+          <svg viewBox="0 0 24 24"><path d="M1 6l5 4 4-3 4 3 5-4" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+          <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M22 11v2" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+      </div>
+      <div class="nav-bar">
+        <!-- Иконка списка желаемого — по клику показываются только добавленные товары -->
+        <div class="nav-btn"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+        <div class="nav-spacer"></div>
+        <div style="width:28px;height:28px;border-radius:50%;background:var(--primary);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;">А</div>
+      </div>
+      <div class="scroll-area">
+        <div class="filter-row">
+          <div class="filter-chip active">Все</div>
+          <div class="filter-chip">Монстера</div>
+          <div class="filter-chip">Алоказия</div>
+          <div class="filter-chip">Сингониум</div>
+        </div>
+
+        <!-- В НАЛИЧИИ -->
+        <div class="shop-section-title">В наличии · 3</div>
+        <div class="products-grid">
+
+          <!-- Новый товар — горошек -->
+          <div class="product-card">
+            <div class="product-img" style="background:#C4D8C4;">
+              <span class="item-new-dot" style="right:auto;left:8px;top:8px;"></span>
+              <div class="product-img-placeholder">🌿</div>
+              <div class="wishlist-btn active">
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-species">Монстера</div>
+              <div class="product-name">Монстера Делициоза</div>
+              <div class="product-sku">арт. 1042</div>
+              <div class="product-price">2 800 <span>₽</span></div>
+              <div class="product-stats">
+                <span class="product-stat">👁 47 интересовались</span>
+                <span class="product-stat">🔖 18 в избранном</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img" style="background:#C8C0B4;">
+              <div class="product-img-placeholder">🪴</div>
+              <div class="wishlist-btn">
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-species">Алоказия</div>
+              <div class="product-name">Алоказия Амазоника</div>
+              <div class="product-sku">арт. 2078</div>
+              <div class="product-price">1 500 <span>₽</span></div>
+              <div class="product-stats">
+                <span class="product-stat">👁 23 интересовались</span>
+                <span class="product-stat">🔖 9 в избранном</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img" style="background:#C4D0C8;">
+              <div class="product-img-placeholder">🌿</div>
+              <div class="wishlist-btn">
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-species">Монстера</div>
+              <div class="product-name">Монстера Боршигиана</div>
+              <div class="product-sku">арт. 1067</div>
+              <div class="product-price">4 200 <span>₽</span></div>
+              <div class="product-stats">
+                <span class="product-stat">👁 61 интересовались</span>
+                <span class="product-stat">🔖 27 в избранном</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- ЗАБРОНИРОВАНО -->
+        <div class="shop-section-title shop-section-title--reserved">Забронировано · 1</div>
+        <div class="products-grid">
+
+          <div class="product-card product-card--reserved">
+            <div class="product-img" style="background:#B8CCC0;">
+              <div class="product-img-placeholder">🌱</div>
+              <div class="wishlist-btn">
+                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </div>
+              <!-- Бейдж БРОНЬ -->
+              <div class="product-status-badge product-status-badge--reserved">БРОНЬ</div>
+            </div>
+            <div class="product-info">
+              <div class="product-species">Сингониум</div>
+              <div class="product-name">Сингониум Подофиллум</div>
+              <div class="product-sku">арт. 3015</div>
+              <div class="product-price">800 <span>₽</span></div>
+              <div class="product-stats">
+                <span class="product-stat">👁 11 интересовались</span>
+                <span class="product-stat">🔖 4 в избранном</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- ПРОДАНО -->
+        <div class="shop-section-title shop-section-title--sold">Продано · 2</div>
+        <div class="products-grid">
+
+          <!-- Проданное растение — затемнено, не кликабельно -->
+          <div class="product-card product-card--sold">
+            <div class="product-img" style="background:#C0B8B8;">
+              <div class="product-img-placeholder">🪴</div>
+              <!-- Без wishlist-btn: проданное не добавляют в избранное -->
+              <div class="product-status-badge product-status-badge--sold">ПРОДАНО</div>
+            </div>
+            <div class="product-info">
+              <div class="product-species">Алоказия</div>
+              <div class="product-name">Алоказия Чёрная</div>
+              <div class="product-sku">арт. 2091</div>
+              <div class="product-price">3 200 <span>₽</span></div>
+            </div>
+          </div>
+
+          <div class="product-card product-card--sold">
+            <div class="product-img" style="background:#C0C4BC;">
+              <div class="product-img-placeholder">🌱</div>
+              <div class="product-status-badge product-status-badge--sold">ПРОДАНО</div>
+            </div>
+            <div class="product-info">
+              <div class="product-species">Сингониум</div>
+              <div class="product-name">Сингониум Неон</div>
+              <div class="product-sku">арт. 3022</div>
+              <div class="product-price">650 <span>₽</span></div>
+            </div>
+          </div>
+
+        </div>
+
+        <div style="height:8px;"></div>
+      </div>
+      <div class="tab-bar">
+        <!-- Горошек на Ленте: появился новый пост -->
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span class="tab-dot"></span></div><div class="tab-label">Лента</div></div>
+        <div class="tab active"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/></svg></div><div class="tab-label">Магазин</div></div>
+        <!-- Горошек на Чате: 2 новых сообщения -->
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span class="tab-dot"></span></div><div class="tab-label">Чат</div></div>
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div><div class="tab-label">Заказы</div></div>
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><div class="tab-label">Отзывы</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== КАРТОЧКА ТОВАРА (В НАЛИЧИИ) ==================== -->
+  <div class="screen-wrap">
+    <div class="screen-label">Карточка товара</div>
+    <div class="phone">
+      <div class="status-bar">
+        <span class="status-time">9:41</span>
+        <div class="status-icons">
+          <svg viewBox="0 0 24 24"><path d="M1 6l5 4 4-3 4 3 5-4" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+          <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M22 11v2" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+      </div>
+      <div class="nav-bar">
+        <div class="nav-back"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+        <div class="nav-spacer"></div>
+        <div style="width:28px;height:28px;border-radius:50%;background:var(--primary);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;">А</div>
+      </div>
+      <div class="scroll-area">
+        <div class="product-detail-img" style="background:#C4D8C4;position:relative;">🌿
+          <div class="pd-fav-btn" style="position:absolute;top:8px;left:8px;width:32px;height:32px;background:rgba(255,255,255,0.88);border-radius:50%;display:flex;align-items:center;justify-content:center;"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+          <div class="pd-dots">
+            <div class="pd-dot active"></div><div class="pd-dot"></div><div class="pd-dot"></div><div class="pd-dot"></div>
+          </div>
+        </div>
+        <div class="pd-body">
+          <div class="pd-species">Монстера</div>
+          <div class="pd-name">Монстера Делициоза</div>
+          <div class="pd-sku">арт. 1042</div>
+          <div class="pd-price-row">
+            <div class="pd-price">2 800 ₽</div>
+          </div>
+          <div class="pd-interest-row">
+            <div class="pd-interest-item">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              <span>Интересовались</span><b>47</b>
+            </div>
+            <div class="pd-interest-item">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+              <span>В избранном</span><b>18</b>
+            </div>
+          </div>
+          <div class="pd-desc-title">О растении</div>
+          <div class="pd-desc">Монстера Делициоза — легендарное тропическое растение с крупными резными листьями. Прекрасно смотрится в интерьере, неприхотлива в уходе и быстро растёт при хорошем освещении.</div>
+        </div>
+        <div class="pd-cta">
+          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          Связаться с продавцом
+        </div>
+        <div style="height:20px;"></div>
+      </div>
+      <div class="tab-bar">
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div><div class="tab-label">Лента</div></div>
+        <div class="tab active"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/></svg></div><div class="tab-label">Магазин</div></div>
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div class="tab-label">Чат</div></div>
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div><div class="tab-label">Заказы</div></div>
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><div class="tab-label">Отзывы</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== КАРТОЧКА ТОВАРА (БРОНЬ) ==================== -->
+  <div class="screen-wrap">
+    <div class="screen-label">Карточка товара · бронь</div>
+    <div class="phone">
+      <div class="status-bar">
+        <span class="status-time">9:41</span>
+        <div class="status-icons">
+          <svg viewBox="0 0 24 24"><path d="M1 6l5 4 4-3 4 3 5-4" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+          <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M22 11v2" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+      </div>
+      <div class="nav-bar">
+        <div class="nav-back"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+        <div class="nav-spacer"></div>
+        <div style="width:28px;height:28px;border-radius:50%;background:var(--primary);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;">А</div>
+      </div>
+      <div class="scroll-area">
+        <div class="product-detail-img" style="background:#B8CCC0;position:relative;">🌱
+          <div class="pd-fav-btn" style="position:absolute;top:8px;left:8px;width:32px;height:32px;background:rgba(255,255,255,0.88);border-radius:50%;display:flex;align-items:center;justify-content:center;"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+          <div class="pd-dots">
+            <div class="pd-dot active"></div><div class="pd-dot"></div><div class="pd-dot"></div>
+          </div>
+        </div>
+
+        <!-- Баннер БРОНЬ между галереей и названием -->
+        <div class="pd-reserved-banner">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          БРОНЬ
+        </div>
+
+        <div class="pd-body">
+          <div class="pd-species">Сингониум</div>
+          <div class="pd-name">Сингониум Подофиллум</div>
+          <div class="pd-sku">арт. 3015</div>
+          <div class="pd-price-row">
+            <div class="pd-price">800 ₽</div>
+          </div>
+          <div class="pd-interest-row">
+            <div class="pd-interest-item">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              <span>Интересовались</span><b>11</b>
+            </div>
+            <div class="pd-interest-item">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+              <span>В избранном</span><b>4</b>
+            </div>
+          </div>
+          <div class="pd-desc-title">О растении</div>
+          <div class="pd-desc">Сингониум Подофиллум — элегантное вьющееся растение с разнообразными листьями. Легко адаптируется к условиям квартиры, хорошо растёт при рассеянном свете.</div>
+        </div>
+
+        <!-- CTA для забронированного: уточнить наличие -->
+        <div class="pd-cta pd-cta--reserved">
+          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          Уточнить у продавца
+        </div>
+        <div style="height:20px;"></div>
+      </div>
+      <div class="tab-bar">
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div><div class="tab-label">Лента</div></div>
+        <div class="tab active"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/></svg></div><div class="tab-label">Магазин</div></div>
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div class="tab-label">Чат</div></div>
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div><div class="tab-label">Заказы</div></div>
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><div class="tab-label">Отзывы</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== ЧАТ ==================== -->
+  <div class="screen-wrap">
+    <div class="screen-label">Чат с продавцом</div>
+    <div class="phone">
+      <div class="status-bar">
+        <span class="status-time">9:41</span>
+        <div class="status-icons">
+          <svg viewBox="0 0 24 24"><path d="M1 6l5 4 4-3 4 3 5-4" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+          <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M22 11v2" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+      </div>
+      <div class="nav-bar">
+        <div class="nav-back"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+        <div style="display:flex;align-items:center;gap:10px;margin-left:4px;">
+          <div class="post-avatar" style="width:32px;height:32px;font-size:12px;">S</div>
+          <div style="font-size:14px;font-weight:700;color:var(--text-1);">Spirit of Plants</div>
+        </div>
+        <div class="nav-spacer"></div>
+        <div style="width:28px;height:28px;border-radius:50%;background:var(--primary);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;">А</div>
+      </div>
+      <div class="scroll-area">
+        <div class="chat-messages">
+          <div class="chat-date-divider">сегодня</div>
+          <div class="msg msg-in"><div class="msg-sender">Spirit of Plants</div>Добро пожаловать! Чем могу помочь?<div class="msg-time">11:02</div></div>
+          <div class="msg msg-out">Здравствуйте! Интересует монстера делициоза, что есть в наличии?<div class="msg-time">11:15</div></div>
+          <div class="msg msg-in"><div class="msg-sender">Spirit of Plants</div>Есть арт. 1042 за 2 800 ₽ и арт. 1067 за 4 200 ₽. Оба в отличном состоянии!<div class="msg-time">11:17</div></div>
+          <div class="msg msg-out">Возьму за 2800. Как оформить?<div class="msg-time">11:20</div></div>
+          <div class="msg msg-in"><div class="msg-sender">Spirit of Plants</div>Напишите адрес и удобное время — оформим всё здесь 🌿<div class="msg-time">11:21</div></div>
+          <div class="chat-new-divider">1 новое сообщение</div>
+        </div>
+      </div>
+      <!-- Расширенное поле ввода — длинное сообщение покупателя (~20% высоты) -->
+      <div class="chat-input-bar chat-input-bar--expanded">
+        <div class="chat-input chat-input--expanded">Москва, Ленинградский проспект, дом 12, кв. 34. Удобно в среду или четверг после 18:00. Оплата наличными при получении — подойдёт?</div>
+        <div class="send-btn" style="align-self:flex-end;">
+          <svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        </div>
+      </div>
+      <div class="tab-bar">
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div><div class="tab-label">Лента</div></div>
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/></svg></div><div class="tab-label">Магазин</div></div>
+        <div class="tab active"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div class="tab-label">Чат</div></div>
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div><div class="tab-label">Заказы</div></div>
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><div class="tab-label">Отзывы</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== СПИСОК ЖЕЛАЕМОГО (фильтр активен) ==================== -->
+  <div class="screen-wrap">
+    <div class="screen-label">Список желаемого (фильтр активен)</div>
+    <div class="phone">
+      <div class="status-bar">
+        <span class="status-time">9:41</span>
+        <div class="status-icons">
+          <svg viewBox="0 0 24 24"><path d="M1 6l5 4 4-3 4 3 5-4" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+          <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="11" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M22 11v2" stroke="currentColor" stroke-width="2"/></svg>
+        </div>
+      </div>
+      <div class="nav-bar">
+        <!-- Иконка активна — заполненная, зелёная -->
+        <div class="nav-btn nav-btn--active"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" fill="var(--heart)" stroke="var(--heart)"/></svg></div>
+        <div class="nav-spacer"></div>
+        <div style="width:28px;height:28px;border-radius:50%;background:var(--primary);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;">А</div>
+      </div>
+      <div class="scroll-area">
+        <div style="padding:10px 14px 4px;font-size:12px;font-weight:600;color:var(--primary);">Список желаемого · 4 товара</div>
+        <div class="products-grid" style="padding:4px 12px 12px;">
+
+          <div class="product-card">
+            <div class="product-img" style="background:#C4D8C4;">
+              <div class="product-img-placeholder">🌿</div>
+              <div class="wishlist-btn active"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+            </div>
+            <div class="product-info">
+              <div class="product-species">Монстера</div>
+              <div class="product-name">Монстера Делициоза</div>
+              <div class="product-sku">арт. 1042</div>
+              <div class="product-price">2 800 <span>₽</span></div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img" style="background:#C8C0B4;">
+              <div class="product-img-placeholder">🪴</div>
+              <div class="wishlist-btn active"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+            </div>
+            <div class="product-info">
+              <div class="product-species">Алоказия</div>
+              <div class="product-name">Алоказия Амазоника</div>
+              <div class="product-sku">арт. 2078</div>
+              <div class="product-price">1 500 <span>₽</span></div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img" style="background:#C4D0C8;">
+              <div class="product-img-placeholder">🌿</div>
+              <div class="wishlist-btn active"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+            </div>
+            <div class="product-info">
+              <div class="product-species">Монстера</div>
+              <div class="product-name">Монстера Боршигиана</div>
+              <div class="product-sku">арт. 1067</div>
+              <div class="product-price">4 200 <span>₽</span></div>
+            </div>
+          </div>
+
+          <div class="product-card product-card--reserved">
+            <div class="product-img" style="background:#B8CCC0;">
+              <div class="product-img-placeholder">🌱</div>
+              <div class="wishlist-btn active"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+              <div class="product-status-badge product-status-badge--reserved">БРОНЬ</div>
+            </div>
+            <div class="product-info">
+              <div class="product-species">Сингониум</div>
+              <div class="product-name">Сингониум Подофиллум</div>
+              <div class="product-sku">арт. 3015</div>
+              <div class="product-price">800 <span>₽</span></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div class="tab-bar">
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div><div class="tab-label">Лента</div></div>
+        <div class="tab active"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M6 2h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/></svg></div><div class="tab-label">Магазин</div></div>
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div class="tab-label">Чат</div></div>
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div><div class="tab-label">Заказы</div></div>
+        <div class="tab"><div class="tab-icon"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><div class="tab-label">Отзывы</div></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  let dark = false;
+  function toggleTheme() {
+    dark = !dark;
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : '');
+    document.getElementById('theme-label').textContent = dark ? 'Светлая тема' : 'Тёмная тема';
+  }
+</script>
+</body>
+</html>

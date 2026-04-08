@@ -1,0 +1,133 @@
+/* =====================================================
+   Spirit of Plants — index.css
+   Навигационная страница макетов
+   ===================================================== */
+
+/* Переопределение отступов тела для главной страницы */
+body { padding: 48px 32px 80px; }
+
+/* Шапка главной страницы (отличается от .page-header в shared.css) */
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  max-width: 900px;
+  margin: 0 auto 56px;
+}
+
+.page-header { margin-bottom: 56px; }
+
+.logo {
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--primary);
+  letter-spacing: -0.5px;
+}
+
+.logo-sub {
+  font-size: 14px;
+  color: var(--text-3);
+  margin-top: 4px;
+  font-weight: 400;
+}
+
+.theme-toggle { margin-top: 4px; }
+
+/* Сетка карточек разделов */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 28px 28px 24px;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s, transform 0.2s, border-color 0.2s;
+  cursor: pointer;
+}
+
+.card:hover {
+  box-shadow: 0 12px 40px var(--shadow);
+  transform: translateY(-2px);
+  border-color: var(--primary);
+}
+
+.card-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--primary-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.card-icon svg { width: 24px; height: 24px; stroke: var(--primary); fill: none; stroke-width: 1.7; }
+
+.card-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-1);
+  letter-spacing: -0.3px;
+  margin-bottom: 6px;
+}
+
+.card-desc {
+  font-size: 13px;
+  color: var(--text-2);
+  line-height: 1.55;
+}
+
+.card-screens {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 20px;
+}
+
+.screen-chip {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--primary);
+  background: var(--primary-light);
+  border-radius: 20px;
+  padding: 3px 9px;
+}
+
+.card-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--primary);
+  margin-top: 20px;
+}
+
+.card-link svg { width: 14px; height: 14px; stroke: var(--primary); fill: none; stroke-width: 2; }
+
+/* Подвал */
+.footer {
+  max-width: 900px;
+  margin: 48px auto 0;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--text-3);
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.footer span { display: flex; align-items: center; gap: 6px; }
+.footer b { color: var(--text-2); }

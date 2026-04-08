@@ -1,0 +1,280 @@
+/* =====================================================
+   Spirit of Plants — feed.css
+   Лента постов и комментарии
+   ===================================================== */
+
+/* =====================================================
+   ПОСТ В ЛЕНТЕ
+   ===================================================== */
+.feed-post {
+  background: var(--surface);
+  margin: 10px 12px;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  transition: background 0.3s, border-color 0.3s;
+}
+
+/* Шапка поста */
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px 8px;
+}
+
+.post-meta { flex: 1; }
+.post-author { font-size: 13px; font-weight: 600; color: var(--text-1); }
+.post-date   { font-size: 11px; color: var(--text-3); margin-top: 1px; }
+
+.post-bookmark {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.post-bookmark svg { width: 18px; height: 18px; stroke: var(--text-3); fill: none; stroke-width: 1.7; }
+.post-bookmark.active svg { stroke: var(--primary); fill: var(--primary); }
+
+/* Фотосетка */
+.post-images-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+
+.post-images-grid .img-slot {
+  aspect-ratio: 1;
+  background: var(--surface-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.img-more-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* Тело поста */
+.post-body { padding: 10px 14px 6px; }
+
+.post-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 7px; }
+
+.tag {
+  background: var(--tag-bg);
+  color: var(--tag-text);
+  font-size: 10px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 20px;
+  letter-spacing: 0.2px;
+}
+
+.post-text { font-size: 14px; line-height: 1.55; color: var(--text-1); }
+.post-text .more { color: var(--text-3); }
+
+/* Emoji-реакции */
+.post-reactions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px 0;
+  flex-wrap: wrap;
+}
+
+.reaction-chip {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--reaction-bg);
+  border-radius: 20px;
+  padding: 4px 9px;
+  font-size: 13px;
+  border: 1px solid var(--border);
+  transition: background 0.2s;
+}
+
+.reaction-chip.active { background: var(--primary-light); border-color: var(--primary); }
+
+.reaction-count { font-size: 12px; font-weight: 600; color: var(--text-2); }
+.reaction-chip.active .reaction-count { color: var(--primary); }
+
+.reaction-add {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--reaction-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  border: 1px solid var(--border);
+}
+
+/* Просмотры */
+.post-views-row {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 6px 14px 4px;
+}
+
+.post-views { display: flex; align-items: center; gap: 4px; }
+.post-views svg { width: 14px; height: 14px; stroke: var(--text-3); fill: none; stroke-width: 1.5; }
+.post-views span { font-size: 11px; color: var(--text-3); font-weight: 500; }
+
+/* Кнопка комментариев (на всю ширину, как в Telegram) */
+.post-comments-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 14px;
+  border-top: 1px solid var(--border);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-2);
+  transition: border-color 0.3s;
+}
+
+.post-comments-btn svg { width: 16px; height: 16px; stroke: var(--text-3); fill: none; stroke-width: 1.7; }
+
+/* =====================================================
+   ЭКРАН КОММЕНТАРИЕВ
+   ===================================================== */
+
+/* Превью поста вверху экрана комментариев */
+.post-preview {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 14px;
+  flex-shrink: 0;
+  transition: background 0.3s, border-color 0.3s;
+}
+
+/* Список комментариев */
+.comments-list {
+  padding: 8px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.comment {
+  display: flex;
+  gap: 9px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.comment:last-child { border-bottom: none; }
+
+.c-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--surface-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-2);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.c-avatar.green { background: var(--primary); color: #fff; }
+
+.c-body { flex: 1; min-width: 0; }
+
+.c-header { display: flex; align-items: center; gap: 8px; margin-bottom: 3px; }
+.c-name { font-size: 12px; font-weight: 600; color: var(--text-1); }
+.c-time { font-size: 10px; color: var(--text-3); }
+
+.c-text { font-size: 13px; line-height: 1.5; color: var(--text-1); }
+
+.c-actions { display: flex; align-items: center; gap: 12px; margin-top: 5px; }
+
+.c-action {
+  font-size: 11px;
+  color: var(--text-3);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.c-action svg { width: 12px; height: 12px; stroke: var(--text-3); fill: none; stroke-width: 1.7; }
+.c-action.liked { color: var(--heart); }
+.c-action.liked svg { stroke: var(--heart); }
+
+.c-reply-link { font-size: 11px; color: var(--primary); font-weight: 600; }
+
+/* Вложенные ответы */
+.replies {
+  margin-top: 8px;
+  padding-left: 12px;
+  border-left: 2px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.reply { display: flex; gap: 7px; }
+
+.r-avatar {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--surface-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9px;
+  font-weight: 600;
+  color: var(--text-2);
+  flex-shrink: 0;
+}
+
+.r-avatar.green { background: var(--primary); color: #fff; }
+
+.r-body { flex: 1; }
+.r-name { font-size: 11px; font-weight: 600; color: var(--text-1); }
+.r-mention { color: var(--primary); font-weight: 600; }
+.r-text { font-size: 12px; line-height: 1.45; color: var(--text-1); margin-top: 2px; }
+
+.r-actions { display: flex; gap: 10px; margin-top: 4px; }
+.r-action { font-size: 10px; color: var(--text-3); font-weight: 500; }
+
+/* Поле ввода комментария */
+.comment-input-bar {
+  padding: 8px 12px 10px;
+  background: var(--nav-bar);
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  transition: background 0.3s, border-color 0.3s;
+}
+
+.comment-input {
+  flex: 1;
+  background: var(--surface-2);
+  border-radius: 20px;
+  padding: 8px 13px;
+  font-size: 13px;
+  color: var(--text-3);
+  border: 1px solid var(--border);
+  transition: background 0.3s;
+}

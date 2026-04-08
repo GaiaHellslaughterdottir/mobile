@@ -1,0 +1,244 @@
+/* =====================================================
+   Spirit of Plants — auth.css
+   Экраны регистрации и авторизации
+   ===================================================== */
+
+/* Флоу-диаграмма */
+.flow-diagram {
+  max-width: 1800px;
+  margin: 0 auto 48px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 24px 28px;
+}
+
+.flow-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-2);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 16px;
+}
+
+.flow-steps { display: flex; align-items: center; flex-wrap: wrap; }
+.flow-step  { display: flex; align-items: center; }
+
+.flow-box {
+  background: var(--primary-light);
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--primary);
+  white-space: nowrap;
+}
+
+.flow-arrow { padding: 0 8px; color: var(--text-3); font-size: 18px; }
+
+.flow-box--new {
+  background: var(--primary);
+  color: #fff;
+}
+
+.flow-note {
+  font-size: 11px;
+  color: var(--text-3);
+  margin-top: 10px;
+}
+
+/* Тело экрана авторизации */
+.auth-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 28px;
+}
+
+/* Иконка */
+.auth-icon {
+  width: 72px;
+  height: 72px;
+  border-radius: 22px;
+  background: var(--primary-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.auth-icon svg { width: 36px; height: 36px; stroke: var(--primary); fill: none; stroke-width: 1.5; }
+
+/* Заголовки */
+.auth-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--text-1);
+  letter-spacing: -0.5px;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.auth-subtitle {
+  font-size: 14px;
+  color: var(--text-2);
+  text-align: center;
+  line-height: 1.5;
+  margin-bottom: 32px;
+}
+
+.auth-subtitle strong { color: var(--text-1); font-weight: 600; }
+
+/* Поле ввода email */
+.auth-input-wrap { width: 100%; margin-bottom: 16px; }
+
+.auth-input-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-2);
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  display: block;
+}
+
+.auth-input {
+  width: 100%;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 14px;
+  padding: 14px 16px;
+  font-size: 16px;
+  color: var(--text-1);
+  transition: border-color 0.2s;
+}
+
+.auth-input.focused { border-color: var(--primary); }
+
+/* Кнопка действия */
+.auth-btn {
+  width: 100%;
+  background: var(--primary);
+  border-radius: 14px;
+  padding: 15px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  text-align: center;
+  margin-top: 8px;
+}
+
+.auth-btn.disabled { background: var(--surface-2); color: var(--text-3); }
+
+/* Подсказка */
+.auth-hint {
+  font-size: 12px;
+  color: var(--text-3);
+  text-align: center;
+  margin-top: 20px;
+  line-height: 1.5;
+}
+
+/* OTP-код */
+.otp-row {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 28px;
+}
+
+.otp-box {
+  width: 44px;
+  height: 54px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--text-1);
+}
+
+.otp-box.filled { border-color: var(--primary); }
+.otp-box.active { border-color: var(--primary); box-shadow: 0 0 0 3px var(--primary-light); }
+
+.otp-timer {
+  font-size: 13px;
+  color: var(--text-3);
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.otp-resend {
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+/* PIN-код */
+.pin-dots-row {
+  display: flex;
+  gap: 18px;
+  justify-content: center;
+  margin-bottom: 36px;
+}
+
+.pin-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid var(--border);
+  background: transparent;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.pin-dot.filled { background: var(--primary); border-color: var(--primary); }
+.pin-dot.error  { background: var(--heart);   border-color: var(--heart); }
+
+.pin-error {
+  font-size: 13px;
+  color: var(--heart);
+  text-align: center;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+/* Нумпад */
+.numpad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  width: 100%;
+}
+
+.num-btn {
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--text-1);
+  border: 1px solid var(--border);
+  transition: background 0.15s;
+}
+
+.num-sub {
+  font-size: 8px;
+  letter-spacing: 1px;
+  color: var(--text-3);
+  text-transform: uppercase;
+  margin-top: 1px;
+  font-weight: 500;
+}
+
+.num-btn.transparent { background: transparent; border-color: transparent; }
+.num-btn svg { width: 22px; height: 22px; stroke: var(--text-2); fill: none; stroke-width: 1.7; }
